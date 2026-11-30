@@ -10,7 +10,7 @@
 //   node scripts/app-events.mjs --shower Geminids   # just that shower's next peak
 // Key: env ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (CI), or locally ../_AppStoreData (AuthKey_*.p8 + AppStoreData.txt).
 // Exit code: 0 nothing to do or all done, 3 drafts were created (CI uses this to open a reminder issue).
-import { readFileSync, readdirSync, statSync, existsSync, appendFileSync } from 'node:fs';
+import { readFileSync, readdirSync, appendFileSync } from 'node:fs';
 import { createPrivateKey, sign } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
