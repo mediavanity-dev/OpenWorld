@@ -16,6 +16,9 @@ import { fileURLToPath } from 'node:url';
 
 const APP_ID = '6835607118'; // OpenEarth
 const MIN_RATE = 80; // only the big showers: Quadrantids, Perseids, Geminids
+// Apple requires a deep link. The openearth:// scheme is registered in ios/App/App/Info.plist (from 1.2.1) and simply
+// opens the app, which deals the night-sky expedition itself on the peak date. Keep the scheme in every version.
+const DEEP_LINK = 'openearth://sky';
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
@@ -113,6 +116,7 @@ async function create(p, terr) {
     attributes: {
       referenceName: p.ref,
       badge: 'SPECIAL_EVENT',
+      deepLink: DEEP_LINK,
       purpose: 'APPROPRIATE_FOR_ALL_USERS',
       purchaseRequirement: 'NO_COST_ASSOCIATED',
       primaryLocale: 'en-US',

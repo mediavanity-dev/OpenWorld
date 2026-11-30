@@ -76,5 +76,16 @@
 	<false/>
 	<key>UIStatusBarStyle</key>
 	<string>UIStatusBarStyleLightContent</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.mediavanity.openworld</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>openearth</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>
