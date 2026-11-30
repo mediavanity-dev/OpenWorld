@@ -1,0 +1,49 @@
+name: Meteor shower In-App Events
+
+# On the 1st of each month, create App Store In-App Event drafts for the big meteor showers peaking in the next
+# 45 days (Quadrantids, Perseids, Geminids; list from src/data/science.js). Drafts only: the owner checks each one
+# in App Store Connect and clicks Submit for Review. When drafts are made, an issue is opened as the reminder.
+# Linux runner on a public repo: free. No npm install needed (the script uses only Node built-ins).
+on:
+  schedule:
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  events:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - name: Create drafts for upcoming showers
+        id: events
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set +e
+          node scripts/app-events.mjs --days 45
+          code=$?
+          if [ "$code" = 0 ] || [ "$code" = 3 ]; then exit 0; fi
+          exit "$code"
+      - name: Remind the owner to submit
+        if: steps.events.outputs.created != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CREATED: ${{ steps.events.outputs.created }}
+        run: |
+          gh issue create \
+            --title "In-App Event ready to submit: $CREATED" \
+            --body "A draft In-App Event was created for: $CREATED.
+
+          1. Open https://appstoreconnect.apple.com/apps/6835607118/distribution/events
+          2. Open the draft, check the dates and text, and click Submit for Review.
+
+          It only describes what the app already does on the peak night. Close this issue once submitted."
