@@ -48,7 +48,7 @@ out, secondary roads at mid zoom, and small streets and paths as you get closer.
 stations) always show; civic and cultural places join at mid zoom; cafés, shops and sport
 appear close up. Icons far from where you're looking fade away to keep the view calm.
 
-You're the small explorer, its jacket in your mode's colour; choose its look (wide hat, cap,
+You're the small explorer, its jacket in your mode's color; choose its look (wide hat, cap,
 beanie or hood) in Settings → *Your explorer*. The ring at its feet
 shows through buildings, so you can always find yourself.
 
@@ -92,7 +92,7 @@ Tap an icon for its name and details. Names also appear on their own when you zo
 close (you can change this in Settings → *Place names*). **Walk within about 30 m of one to
 discover it.**
 
-- Once discovered, an icon turns grey (or pale for an echo); places that are closed right
+- Once discovered, an icon turns gray (or pale for an echo); places that are closed right
   now look dark.
 - The panel (top-right on computers, bottom on phones) shows your **claimed / home /
   echoes** scores and an arrow pointing to the **nearest place you haven't found yet**.
@@ -198,7 +198,7 @@ screen. It only counts in Walk or Home mode.
 **The compass ring.** On an expedition, a ring around your character points the way to its goal
 (a race's finish, a bounty's habitat): **blue** when it's far (over 300 m), **gold** when you're
 getting close, **orange** when you're very close (under 100 m), and it glows when you're there. A
-mystery shows only its colour until you're warm (about 150 m), so it stays a puzzle. The faint
+mystery shows only its color until you're warm (about 150 m), so it stays a puzzle. The faint
 white circle is your GPS accuracy (how sure the phone is of your position).
 
 **The radar** (the small circle; bottom-left on computers, top-right on phones) turns with you and
@@ -212,7 +212,7 @@ you've walked glows along your paths, and faint dots are places nearby you haven
 
 **Your explorer's look:** Settings → *Your explorer*: an outfit (Field jacket, Rain gear, Hiker,
 Naturalist, Birdwatcher, Night explorer, Winter, Coastal, or a very loud Rainbow) and headwear
-(wide hat, cap, beanie, hood). The jacket stays in your mode's colour, except in Rainbow.
+(wide hat, cap, beanie, hood). The jacket stays in your mode's color, except in Rainbow.
 
 The **minimap** (bottom-left on computers, top-right on phones) shows the ground you've
 explored lit up, the rest in fog, plus nearby places. Tap it to open the journal map.
@@ -279,7 +279,7 @@ opens by itself when you start. Pick a quest; tap the box (or the pill) to come 
   for well-known places, a real fact ("Nicholas Hawksmoor designed me."). Extra clues can come
   from its encyclopedia entry, always with the name blanked out.
 - **🎯 Bounty: track.** A "wanted" poster for an animal really recorded near you, and the
-  habitat it likes ("the nearest water is 240 m west"). Hunts there favour it; reach it or
+  habitat it likes ("the nearest water is 240 m west"). Hunts there favor it; reach it or
   photograph it. Rushing in makes it flee and costs a star.
 - **⏱ Race: beat the clock.** Get to the highest ground nearby (or a viewpoint or landmark)
   inside par time, or before the real sunset when it's close. The minimap marks the finish.
@@ -312,7 +312,7 @@ within about 90 m if it doesn't finish by itself.
 
 **Bounties, in the habitat.** When you reach the animal's habitat, a card pops up: where and when
 to look, and what it is. Then either follow its signs (🐾, the green glow) until it shows itself,
-or, if you spot it yourself, tap **👀 I saw it!** (on your honour, like a geocache): it finishes
+or, if you spot it yourself, tap **👀 I saw it!** (on your honor, like a geocache): it finishes
 the bounty, adds the species to your life list and marks the card *Seen in the wild*. **Log your
 sighting on iNaturalist** opens iNaturalist with the species filled in. If the habitat doesn't
 register, **I'm there!** appears within about 90 m of the spot.
@@ -359,7 +359,7 @@ Beacons are hidden until they can be shared with other players (see the backlog'
 content plan). Any you placed are kept in your profile and backups, and will come back.
 When they return: tap **Place beacon** (or press **B**) to drop a glowing marker where you're
 standing, with a label of your choice. Beacons stay put for good, even when the map data
-changes. Their colour tells you what they're attached to:
+changes. Their color tells you what they're attached to:
 
 - **gold**: attached to a nearby place or building
 - **teal**: attached to the ground
@@ -375,7 +375,7 @@ mysteries love them. You won't see this layer anywhere you haven't earned it.
 
 ### Explorer depth (journal → Areas)
 
-The game rewards knowing a place, not travelling far. For each area (about 1.5 km across) the
+The game rewards knowing a place, not traveling far. For each area (about 1.5 km across) the
 journal shows how much of its public streets and paths you've walked, and a tier: **Explored**
 (25%), **Surveyed** (50%), **Mapped** (75%) and **Known by heart** (90%). Your **explorer score**
 adds up each area's share squared, so ten areas you know well beat a hundred you've passed
@@ -400,7 +400,7 @@ except the map, place icons and street names. Tap it again to bring it all back.
 - Discoveries and creatures give a short **vibration** (Android).
 - **Settings → Show technical details** brings back your exact position, the location fix and
   the event log in the panels (hidden by default to keep the screen calm).
-- **Settings** also has **units** (metres/°C or feet/°F), **large text**, **reduce motion**
+- **Settings** also has **units** (meters/°C or feet/°F), **large text**, **reduce motion**
   (no flashes, swaying or bobbing) and an optional quiet **ambient soundscape** (wind, rain,
   birdsong), generated on your device.
 - **Install it like an app**: in your browser's menu choose *Add to Home Screen* / *Install*.
@@ -462,6 +462,6 @@ card; Macrostrat (geology), Open-Meteo's climate archive, iNaturalist taxon page
 (geology). "Locate via internet" asks geojs.io where your connection is. Your discoveries,
 species, beacons and home base are never uploaded. At start the game reads a small public
 file from its own website (`switches.json`) listing any data service that has asked us to pause;
-nothing is sent with it. Wildlife photos are only ones whose licence allows use in any app
+nothing is sent with it. Wildlife photos are only ones whose license allows use in any app
 (public domain, CC BY, CC BY-SA), each credited. In AR, the camera image stays on your
 screen and is never recorded or sent anywhere.

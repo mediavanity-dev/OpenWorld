@@ -31,7 +31,7 @@ a mollusc (Garden Snail) and an amphibian (European Common Frog).
 
 Which kinds appear also depends on the ground you're on (fish and frogs near water, more of
 everything in parks and woods than in streets) and the time of day (at night, mostly mammals,
-insects, birds and frogs). Only photos whose licence allows use in any app are shown (public
+insects, birds and frogs). Only photos whose license allows use in any app are shown (public
 domain, CC BY, CC BY-SA), each credited.
 
 ## How you find them
@@ -67,6 +67,6 @@ what it is. Then finish it **either way**:
 
 - **🎮 In the game:** follow its signs until the game's one shows itself, and walk up to it or
   photograph it. The longer you search in the right habitat, the likelier it turns up.
-- **🌿 For real:** if you see the actual animal, tap **I saw it!** It's on your honour. It adds
+- **🌿 For real:** if you see the actual animal, tap **I saw it!** It's on your honor. It adds
   the species to your life list, and the card says *Seen in the wild*. **Log a real sighting on
   iNaturalist** opens iNaturalist with the species filled in, so it can count for science too.

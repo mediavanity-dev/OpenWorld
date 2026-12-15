@@ -65,7 +65,7 @@ export class Minimap {
     bg.addColorStop(0, 'rgba(30,38,48,0.92)'); bg.addColorStop(1, 'rgba(14,18,24,0.94)');
     g.fillStyle = bg; g.fillRect(0, 0, W, W);
 
-    // scale: two faint rings, labelled
+    // scale: two faint rings, labeled
     g.strokeStyle = 'rgba(255,255,255,0.12)'; g.lineWidth = Math.max(1, W / 160);
     font(W / 19);
     for (const m of RINGS_M) {

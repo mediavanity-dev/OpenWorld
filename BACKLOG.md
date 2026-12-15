@@ -69,7 +69,7 @@ performance is unaffected.
 
 ### Legal / policy
 
-Terms of use, content licence (e.g. CC BY-SA so it can be shared), takedown process,
+Terms of use, content license (e.g. CC BY-SA so it can be shared), takedown process,
 age gating if needed, GDPR/CCPA data requests, and app-store UGC rules (item 3).
 
 **First step:** text-only "field notes on a place", reviewed manually, in the test
@@ -90,7 +90,7 @@ Candidates with public, approved APIs *(verify each)*:
 | **iNaturalist** | Post your AR creature photos as real observations; import your life list | OAuth; contributes to real science. |
 | **Opencaching (OKAPI)** | Geocaches as collectibles; log finds | Free per-site keys; logging finds needs OAuth. |
 | **Strava** | Import walks/runs as explored ground and distance | Token exchange needs a client secret, so it needs a small backend. |
-| **Wikimedia Commons** | Upload your AR photos of landmarks (free licence) | OAuth; good for open data. |
+| **Wikimedia Commons** | Upload your AR photos of landmarks (free license) | OAuth; good for open data. |
 | **Mapillary** | Street-level photos at a place | Token-based API. |
 | **Geocaching.com** | Caches | Partner-only API; hobby apps generally not approved. |
 
@@ -113,7 +113,7 @@ and a privacy policy listing every connected service.
 Not necessarily. Three routes:
 
 1. **Wrap the web app** (Capacitor): reuse nearly all code; add native plugins for
-   location, camera, compass, haptics, background behaviour. Fastest. Risk: Apple rejects
+   location, camera, compass, haptics, background behavior. Fastest. Risk: Apple rejects
    apps that are "just a website" (Guideline 4.2, minimum functionality), so it must
    use native capabilities meaningfully (e.g. native AR, offline maps, notifications,
    widgets).
@@ -143,7 +143,7 @@ possibly rendering) to native modules or (2) if the game earns it.
   API's terms, including Open-Meteo's non-commercial free tier (commercial use needs a plan).
 - Age rating questionnaire; content rating; kids policies if targeting children.
 - No hidden features; review notes and a demo path for reviewers (location-based apps
-  need a way to test without travelling).
+  need a way to test without traveling).
 
 **Apple-specific**
 - Privacy manifest (`PrivacyInfo.xcprivacy`) and reasons for "required reason" APIs.
@@ -170,7 +170,7 @@ nudges are not built.*
 A gentle reason to open the app, in the spirit of the game (no streak guilt, no nagging):
 
 - **One morning nudge, opt-in, at a time the player picks:** "Today's expeditions are ready: a
-  riddle about a 300-year-old church, a wanted Grey Heron and a race to the high ground." The
+  riddle about a 300-year-old church, a wanted Gray Heron and a race to the high ground." The
   board is dealt on the device, so the text can be built locally (local notifications; no server).
   At most one a day; none if the app was already opened that day; quiet hours respected.
 - **Moments from the real world** (each its own switch): "Sunset in 45 minutes: a race to the
@@ -254,7 +254,7 @@ the secret) and add them as `OKAPI_KEY_*` build variables.*
 
 *Status: **built** (Nov 2026), dormant until consumer keys are added as GitHub variables
 (see README → Geocaching setup). Read-only: caches as a place class with their own icon,
-card with D/T, size, hint, attribution and listing link; honour-system "I found it" (near the
+card with D/T, size, hint, attribution and listing link; honor-system "I found it" (near the
 cache, Present/Home only) recorded in the journal. Next: logging finds back to Opencaching
 needs OAuth 1.0a with the consumer secret, so a small backend (e.g. a serverless function);
 Opencaching.de listings are CC BY-NC-ND, so commercial use would need permission.*
@@ -298,7 +298,7 @@ stays secondary (e.g. directions remain, but tucked away).
    - "Lost places": discoveries of things that *used to be* here, found only with the lens.
 
 3. **A living world.**
-   - Creatures with simple behaviours: birds that flock and fly off when you approach,
+   - Creatures with simple behaviors: birds that flock and fly off when you approach,
      animals that hide in woods, insects on warm days; real weather changes who appears
      (rain brings amphibians, night brings moths and owls).
    - Rare real events become in-game events: meteor showers, full moons, first frost,
@@ -368,7 +368,7 @@ Test the rule of thumb: *is there something worth chasing within two minutes of 
 ### What to avoid
 
 Loot boxes, energy timers, streak guilt, XP pop-ups, mascots, and anything that rewards
-travelling fast or trespassing. Keep the honesty rules (Roam never counts as real).
+traveling fast or trespassing. Keep the honesty rules (Roam never counts as real).
 
 ### Suggested path
 
@@ -398,7 +398,7 @@ Walk / Home / Roam. The beta stays as the place to try the next ideas.*
 
 ---
 
-## 8. Reward exploring deeply, not travelling far ("explorer depth")
+## 8. Reward exploring deeply, not traveling far ("explorer depth")
 
 **Problem:** distance and "places visited" reward whoever can afford to travel. Someone who flies
 Paris → Athens → Los Angeles → Kyoto and sees the streets around four airports is not more of an
@@ -409,7 +409,7 @@ explorer than someone who has walked every street of St. Louis. The measure has 
 is recorded at **any** speed today, so driving or riding a train through a town "explores" it.
 Only walking distance is speed-filtered (`ENCOUNTER_MAX_SPEED`). Cells should count only when
 entered at walking or running speed, and ideally only after a short dwell (some seconds, or a
-few metres of path inside the cell).
+few meters of path inside the cell).
 
 **The measure: coverage of neighbourhoods, not their number.**
 - Split the world into **neighbourhoods** (the existing map areas, or geohash-6 cells of about
@@ -424,7 +424,7 @@ few metres of path inside the cell).
   neighbourhoods at Surveyed and above). Squaring makes depth count far more than breadth:
   ten neighbourhoods at 80% score 6.4, while a hundred airport-adjacent neighbourhoods at 3%
   score 0.09.
-- **Normalised by what exists:** coverage is relative to the walkable ground and places that
+- **Normalized by what exists:** coverage is relative to the walkable ground and places that
   are actually there, so a rural village and a dense city are equally completable.
 - **Freshness without travel:** "new ground this week" (cells never walked before) and
   variety of conditions (night, rain, seasons, golden hour) reward going out differently,
@@ -449,7 +449,7 @@ at each new tier, and the explorer score (beta and main). Not yet: dwell time, U
 ## 9. Leaderboards and comparing with other players (sustainably)
 
 **Goal:** let players compare ranks and accomplishments, without accounts, costs or privacy
-risks that grow with the player count, and without rewarding cheaters or travellers.
+risks that grow with the player count, and without rewarding cheaters or travelers.
 
 **Constraints:** the site is static, with no server and no accounts. Positions must never be
 uploaded. Everything the client sends can be faked. Running costs must stay near zero.
@@ -566,7 +566,7 @@ Deptford"). Real data only, as everywhere else.
 | Tier in an area | What opens there | Real data behind it |
 |---|---|---|
 | **Surveyed** (50% walked) | Small things most people walk past: survey marks and benchmarks, plaques and memorial benches (the inscription becomes the riddle, name blanked), boundary stones, milestones, wayside crosses and shrines, historic wells, old post boxes dated by their royal cipher | OSM: `man_made=survey_point`, `memorial=plaque/bench/stone`, `inscription=*`, `historic=boundary_stone/milestone/…`, `amenity=post_box` + `royal_cypher`; one Overpass query per area, cached |
-| **Mapped** (75%) | The past layer: old street names ("this lane used to be called…"), the oldest buildings on your streets, lost places that used to stand here; your last unwalked streets highlighted as an *Uncharted* quest | OSM `old_name`, building `start_date`; OpenHistoricalMap (*verify* its API and licence) |
+| **Mapped** (75%) | The past layer: old street names ("this lane used to be called…"), the oldest buildings on your streets, lost places that used to stand here; your last unwalked streets highlighted as an *Uncharted* quest | OSM `old_name`, building `start_date`; OpenHistoricalMap (*verify* its API and license) |
 | **Known by heart** (90%) | Steward: watch your area through the seasons (species recorded only in certain months), and become a contributor: report missing or wrong places as OpenStreetMap Notes, log real sightings to iNaturalist | iNaturalist seasonality; OSM Notes and iNaturalist sign-in (item 2) |
 
 The last tier closes the loop: the deepest players start improving the open data the game is
@@ -575,7 +575,7 @@ built from.
 *Status (Nov 2026): the **Surveyed** layer is **built** in the beta (feature switch "Deeper
 layers"; `src/data/deep.js`). It opens the first time half an area's streets are walked (on
 foot or from home), announces itself once, adds the small finds to that area as history places,
-and mysteries favour them, using an inscription as the riddle's second line. Not yet verified
+and mysteries favor them, using an inscription as the riddle's second line. Not yet verified
 against live Overpass results: every public Overpass server was overloaded on the day it was
 built (the query was accepted; the servers were too busy to run it). The layer simply stays
 empty until a query succeeds. Next: the Mapped layer.*

@@ -5,7 +5,7 @@
 //   Mystery (deduce): an unnamed real place nearby, described as a riddle. Buy clues
 //                     (each costs a star); visiting the wrong place nudges you on.
 //   Bounty  (track):  a real species recorded locally is "wanted". Head to the habitat it
-//                     likes; hunts there favour it.
+//                     likes; hunts there favor it.
 //   Race    (beat the clock): reach the local high ground (or a landmark) inside par time,
 //                     or before the real sunset when it's close.
 //
@@ -127,9 +127,9 @@ const RIDDLE_KIND = {
   ruins: ["I used to be whole. Now I’m more interesting.", "Time took my roof but left my story.", "I’m what’s left when everyone stops repairing.", "Ivy and history are holding me up."],
   castle: ["Walls, gates and old quarrels: I’ve seen them all.", "I was built to keep people out. Now I let everyone in.", "Kings and sieges came and went; my walls stayed."],
   windmill: ["I worked with the wind long before it was fashionable.", "My arms turn, but I never wave.", "I turned wind into bread."],
-  spring: ["Water finds its own way out, right here.", "I start small, and I never run dry.", "Underground, I’ve been travelling for years to get here."],
+  spring: ["Water finds its own way out, right here.", "I start small, and I never run dry.", "Underground, I’ve been traveling for years to get here."],
   bridge: ["I join two places that would rather be apart.", "Water goes under me, people go over me.", "I hold up everyone who crosses me, and I never complain."],
-  tower: ["I was built to be seen from far away.", "I’m taller than my neighbours, and I know it.", "From my top you could see the next town."],
+  tower: ["I was built to be seen from far away.", "I’m taller than my neighbors, and I know it.", "From my top you could see the next town."],
   lighthouse: ["I keep watch so ships don’t have to guess.", "My best work happens in the dark."],
   well: ["Long before taps, everyone came to me.", "I’m a hole with a very important job."],
   garden: ["Somebody plans every flower in me.", "Bees know my address.", "I’m nature with a gardener."],
@@ -287,7 +287,7 @@ export function applyFacts(o, f, extract = null) {
 const human = (s) => (s || '').replace(/_/g, ' ');
 function eraText(y) { return y < 1800 ? `the ${Math.floor(y / 100) * 100}s` : `the ${Math.floor(y / 10) * 10}s`; }
 
-// Era choices for the age-guess at the end of a mystery (wide bands, so it's a judgement call)
+// Era choices for the age-guess at the end of a mystery (wide bands, so it's a judgment call)
 export const ERAS = [
   { id: 'old', label: 'Before 1700', test: (y) => y < 1700 },
   { id: '18c', label: '1700s', test: (y) => y >= 1700 && y < 1800 },
@@ -1201,7 +1201,7 @@ export class Quests {
   // game hooks
   bounty() { const o = this.active(); return o?.type === 'bounty' ? o : null; }
   onFlee(sp) { const o = this.bounty(); if (o && o.sp.id === sp.id) { o.fled++; this.profile.save(); } }
-  /** "I saw it!": the player saw the bounty's animal (or plant) for real. On their honour, like a geocache. */
+  /** "I saw it!": the player saw the bounty's animal (or plant) for real. On their honor, like a geocache. */
   sawIt() {
     const o = this.bounty();
     if (!o) return false;

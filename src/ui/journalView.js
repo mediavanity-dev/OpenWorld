@@ -213,7 +213,7 @@ function records(profile) {
     ${row('First claim', r.firstClaim ? `${esc(r.firstClaim.name)} <small>(${esc(r.firstClaim.date)})</small>` : null)}
     ${row(`Walked (${WALK})`, fmtDist(profile.data.stats.meters.present || 0))}
     ${row('Walked (Home)', fmtDist(profile.data.stats.meters.home || 0))}
-    ${row('Travelled virtually (Roam)', fmtDist(profile.data.stats.meters.roam || 0))}
+    ${row('Traveled virtually (Roam)', fmtDist(profile.data.stats.meters.roam || 0))}
     <p class="credit">Records only count real visits (${WALK} or Home), never Roam.</p>`;
 }
 

@@ -150,7 +150,7 @@ export function makeChunk(p, { anisotropy = 4 } = {}) {
       }
       return near ? { name: near.name, d: nd } : null;
     },
-    // the name of the pond, lake or river labelled nearest a spot (within maxM metres), or null
+    // the name of the pond, lake or river labeled nearest a spot (within maxM metres), or null
     waterNameNear(lat, lon, maxM = 350) {
       let best = null, bd = maxM;
       for (const w of p.waterNames || []) { const d = haversine(lat, lon, w.lat, w.lon); if (d < bd) { bd = d; best = w.name; } }

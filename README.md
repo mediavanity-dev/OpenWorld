@@ -151,7 +151,7 @@ docs/GUIDE.md             the full player guide
 - Base map comes from a CDN (1 request per ~1.5 km tile); Overpass detail is background-only.
 - Quality tiers (pixel ratio, texture size, tree count, particle count, frame cap) with auto
   step-down when frame rate drops, battery-low switching, and a 20 fps idle cap when nothing moves.
-- Trees are instanced, with a low-poly variant outside the centre tile; weather effects are
+- Trees are instanced, with a low-poly variant outside the center tile; weather effects are
   shader uniforms plus one particle draw call.
 
 ## Anchors (the core idea)
@@ -182,7 +182,7 @@ snap to the current terrain.
 - Wildlife photos: only openly licensed (CC/public-domain) iNaturalist photos are shown.
 - Place search & country lookup: OSM Nominatim. IP location: geojs.io.
 - Geocaches: the Opencaching network (OKAPI); listings © their owners under each site's
-  licence (e.g. Opencaching.de CC BY-NC-ND), shown unmodified with attribution and a link.
+  license (e.g. Opencaching.de CC BY-NC-ND), shown unmodified with attribution and a link.
 - Photos of places: Wikimedia Commons (free licences, credited on hover).
 
 ### Geocaching setup (project owner)

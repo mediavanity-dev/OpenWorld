@@ -326,7 +326,7 @@ export class Game {
     if (!poi.gc?.startOnly && d > this.cacheReach()) return { ok: false, why: `Get within ${Math.round(this.cacheReach())} m of the cache.` };
     return { ok: true, d };
   }
-  // Honour system, like geocaching itself: you say you found it, we remember where and when.
+  // Honor system, like geocaching itself: you say you found it, we remember where and when.
   logCache(poi) {
     const can = this.canLogCache(poi);
     if (!can.ok) return this.emit('error', can.why);

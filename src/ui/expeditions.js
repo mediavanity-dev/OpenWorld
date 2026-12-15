@@ -160,7 +160,7 @@ export function initExpeditions(ctx) {
       art = `<div class="qart bounty">${o.sp.photo && safeUrl(o.sp.photo) ? `<img src="${esc(o.sp.photo)}" alt="" loading="lazy" />` : `<span style="color:${GROUP_STYLE[o.sp.group]?.color || '#5fd08a'}">●</span>`}<em>WANTED</em></div>`;
       const lbl = GROUP_STYLE[o.sp.group]?.label || 'creature';
       hook = `<p class="qhook"><i>${esc(o.sp.sci || '')}</i>, ${/^[aeiou]/.test(lbl) ? 'an' : 'a'} ${esc(lbl)} recorded <b>${o.sp.count}</b> times near here by real naturalists.</p>
-        <p class="qhook">${o.habitat ? `It favours ${esc(o.habitat.text)}: the nearest is ${o.habitat.d ? `about ${fmtDist(o.habitat.d)} to the <b>${o.habitat.sector}</b>` : '<b>right here</b>'}.` : 'It gets by among the streets. Keep your eyes open as you walk.'}</p>`;
+        <p class="qhook">${o.habitat ? `It favors ${esc(o.habitat.text)}: the nearest is ${o.habitat.d ? `about ${fmtDist(o.habitat.d)} to the <b>${o.habitat.sector}</b>` : '<b>right here</b>'}.` : 'It gets by among the streets. Keep your eyes open as you walk.'}</p>`;
       meta.push('Two ways to finish: track the game’s one in its habitat (🐾 signs, approach gently), or see a real one and tap “I saw a real one!”');
       if (isAct) {
         // help as you go: field notes once you're in its habitat, and a last-sighting clue
@@ -265,7 +265,7 @@ export function initExpeditions(ctx) {
         <td>${r.x}</td><td>${r.s}</td><td>${r.e}</td><td>${r.sp}</td><td>${r.me ? '' : `<button class="lg-del" data-qdel="${esc(r.k)}" aria-label="Remove ${esc(r.n)}">✕</button>`}</td></tr>`).join('')}
       </tbody></table>
       ${fr.length ? '' : '<p class="credit">No friends added yet. Ask a friend who plays the beta for their code.</p>'}
-      <p class="credit">Depth is the explorer score: how thoroughly you've walked your areas, not how far you've travelled. Friends' rows update when they send you a new code. Codes can be edited by hand, so this is for fun among friends.</p>`;
+      <p class="credit">Depth is the explorer score: how thoroughly you've walked your areas, not how far you've traveled. Friends' rows update when they send you a new code. Codes can be edited by hand, so this is for fun among friends.</p>`;
   }
   async function share() {
     const url = shareLink();
@@ -454,7 +454,7 @@ export function initExpeditions(ctx) {
       <div class="hb-top">${img ? `<img src="${esc(img)}" alt="">` : ''}<div><h2>${esc(o.sp.name)}</h2><p class="muted"><i>${esc(o.sp.sci || '')}</i></p></div></div>
       ${notes}
       <div class="hb-way"><b>🎮 In the game</b><span>The game’s ${esc(o.sp.name)} is somewhere in this habitat. Watch for its signs (🐾 on the tracker, a green glow on the minimap), follow them until it shows itself, then walk up to it gently or photograph it in camera view.</span></div>
-      <div class="hb-way"><b>🌿 For real</b><span>Seeing a real one finishes it too: tap <b>I saw a real one!</b> It’s on your honour, and you can log it for science on iNaturalist.</span></div>
+      <div class="hb-way"><b>🌿 For real</b><span>Seeing a real one finishes it too: tap <b>I saw a real one!</b> It’s on your honor, and you can log it for science on iNaturalist.</span></div>
       <div class="hb-btns"><button class="primary" data-hb="saw">👀 I saw a real one!</button><button data-hb="later">Keep looking</button></div>
       <a class="hb-inat" href="https://www.inaturalist.org/observations/new?taxon_id=${encodeURIComponent(o.sp.id)}" target="_blank" rel="noopener">Log a real sighting on iNaturalist ↗</a>
       ${helperApps(o.sp)}

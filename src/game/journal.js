@@ -9,7 +9,7 @@ import { groupOf } from '../world/icons.js';
 import { walkCells } from './reach.js';
 
 // Depth of exploration per area (BACKLOG item 8): the share of its public paths and streets
-// walked for real. Rewards knowing a place, not travelling far.
+// walked for real. Rewards knowing a place, not traveling far.
 export const DEPTH_TIERS = [[0.9, 'Known by heart'], [0.75, 'Mapped'], [0.5, 'Surveyed'], [0.25, 'Explored'], [0, 'Visited']];
 /** Share of an area's streets walked that opens its deep layer (Surveyed). */
 export const DEEP_AT = 0.5;

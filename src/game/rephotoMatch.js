@@ -2,7 +2,7 @@
 // How well does the live camera view line up with an old photo? Both are reduced to small
 // greyscale images, turned into edge maps (outlines of buildings, rooflines, kerbs: the
 // things that survive a century, unlike colour, light and film grain), and compared with
-// normalised cross-correlation. Pure functions on plain arrays, so they can be tested.
+// normalized cross-correlation. Pure functions on plain arrays, so they can be tested.
 
 /** RGBA bytes -> greyscale [0, 1]. @param {Uint8ClampedArray | number[]} rgba */
 export function toGray(rgba, w, h) {
@@ -25,7 +25,7 @@ export function edges(g, w, h) {
   return e;
 }
 
-/** Normalised cross-correlation in [-1, 1] (0 when either image is flat). */
+/** Normalized cross-correlation in [-1, 1] (0 when either image is flat). */
 export function ncc(a, b) {
   const n = Math.min(a.length, b.length);
   let ma = 0, mb = 0;

@@ -27,7 +27,7 @@ export function initHomeSetup(ctx, { parsePlace }) {
         really are, and it can only move once every ${RULES.HOME_COOLDOWN_DAYS} days.</p>
       ${locked ? `<p class="msg">Your home base is set. It can move again in ${locked} days.</p>` : `
       <button id="hs-device" class="primary hs-big">📍 Use this device's location</button>
-      <p class="hint">Computers usually find themselves by Wi-Fi, often to within a few dozen metres. Your browser will ask first.</p>
+      <p class="hint">Computers usually find themselves by Wi-Fi, often to within a few dozen meters. Your browser will ask first.</p>
       <form id="hs-form" class="row"><input id="hs-q" placeholder="…or type your street, postcode or a nearby place" autocomplete="off" aria-label="Your street, postcode or a nearby place" /><button type="submit">Find</button></form>
       <p id="hs-msg" class="msg"></p>
       <div id="hs-confirm" class="hs-confirm" hidden><p id="hs-where"></p><button id="hs-set" class="primary hs-big">Set my home base here</button></div>`}

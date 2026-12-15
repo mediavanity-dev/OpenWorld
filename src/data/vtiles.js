@@ -253,7 +253,7 @@ export function normalizeTile(vt) {
       out.pois.push({ ref, px: g.x, py: g.y, name: p.name, ...(en && en !== p.name ? { nameEn: en } : {}), kind: `${kind}:${p.subclass || p.class}`, cls: p.class, rank: p.rank || 99 });
     }
   }
-  // the most local recognisable place name in this tile (for survey/journal labels)
+  // the most local recognizable place name in this tile (for survey/journal labels)
   const pl2 = vt.layers.place;
   if (pl2) {
     const ORDER = { neighbourhood: 0, quarter: 1, suburb: 2, hamlet: 3, village: 4, town: 5, city: 6 };
