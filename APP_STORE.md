@@ -10,7 +10,7 @@ Actions allowance.
 
 | Path | Purpose |
 | --- | --- |
-| `capacitor.config.json` | App ID `com.mediavanity.openworld`, home-screen name OpenEarth, background colour |
+| `capacitor.config.json` | App ID `com.mediavanity.openworld`, home-screen name OpenEarth, background color |
 | `scripts/build-www.mjs` | `npm run build:app`: the Vite build into `www/`, without the service worker or web manifest; fails on remote scripts or analytics |
 | `src/boot.js` | Entry point: inside the app, loads `src/native/` first (storage must be ready before the game reads its profile) |
 | `src/native/native.js` | Native storage (Preferences), haptics, location, the tip jar plugin |
@@ -66,7 +66,7 @@ it at its next start, and the game carries on without that data.
 - App Store Connect: the app record, the internal TestFlight group, the three tip products
   (consumables, with a review screenshot), App Privacy, age rating, listing, screenshots,
   support and privacy pages, then Submit for Review.
-- Review notes must give reviewers a way to play without travelling: **Roam** anywhere (for example
+- Review notes must give reviewers a way to play without traveling: **Roam** anywhere (for example
   Greenwich), and that Walk mode uses the phone's real location.
 
 ## Store listing and screenshots
@@ -82,3 +82,13 @@ it at its next start, and the game carries on without that data.
   screenshots for that version.
 - Support and privacy pages: https://mediavanity-dev.github.io/openearth-app/ (repo `openearth-app`).
 
+
+## In-App Events (meteor showers, from 2026-11-30)
+
+- `scripts/app-events.mjs` creates App Store In-App Event drafts for the Quadrantids, Perseids and Geminids (from
+  `SHOWERS` in `src/data/science.js`), with the shared art in `fastlane/events/` (`scripts/event-art.mjs` redraws
+  it). It never submits. The **Meteor shower In-App Events** workflow runs it on the 1st of each month and opens an
+  issue when a draft needs the owner's Submit click (event page → Add for Review → submit).
+- Apple requires an **event deep link**. Since 1.2.1 the app registers the `openearth://` scheme
+  (`CFBundleURLTypes` in `ios/App/App/Info.plist`); events use `openearth://sky`, which just opens the app. Keep the
+  scheme in every future version, or the events break.
